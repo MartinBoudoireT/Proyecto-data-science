@@ -1,5 +1,5 @@
-# Proyecto_DC
-Proyecto final data science
+# Proyecto Data Science
+Proyecto final data science elaborado por Martín Boudoire Troncoso y Mauricio Antio
 
 # ETc del Cultivo por FAO-56 — Doble Kc y Riego al 50 % TAW
 
